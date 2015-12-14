@@ -1,1 +1,1 @@
-- [[use with exception_notification]]
+- [[use with another exception handler]]
