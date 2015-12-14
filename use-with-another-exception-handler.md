@@ -1,3 +1,4 @@
+restful_error provides ```render_exception``` which you can call after other handlings.
 ```ruby
 class ApplicationController < ActionController::Base
 
